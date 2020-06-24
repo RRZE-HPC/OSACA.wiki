@@ -11,5 +11,11 @@ For an innermost loop kernel in assembly, this tool allows automatic instruction
 
 # Motivation
 In areas of computer science and computational applications in general, the key of efficient software is performance.
-Optimization of modern programs therefore is an important part of programming and computational science but turns out to be complex and extremely difficult.  
-This is an effort to develop an easy to use but yet powerful static performance analysis tools for...
+Optimization of modern programs therefore is an important part of computational science but turns out to be complex and extremely difficult.
+
+This is an effort to develop an easy to use but yet powerful static performance analysis tools for Linux operating systems.
+OSACA is capable of analyzing ... **TODO**
+
+# Acknowledgement
+If you use OSACA for scientific work you can cite us as:
+**TODO**
