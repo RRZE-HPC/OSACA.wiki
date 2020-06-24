@@ -8,3 +8,8 @@ For an innermost loop kernel in assembly, this tool allows automatic instruction
 
 # Download
 <a href=https://github.com/RRZE-HPC/OSACA/releases>Release page at GitHub</a>
+
+# Motivation
+In areas of computer science and computational applications in general, the key of efficient software is performance.
+Optimization of modern programs therefore is an important part of programming and computational science but turns out to be complex and extremely difficult.  
+This is an effort to develop an easy to use but yet powerful static performance analysis tools for...
