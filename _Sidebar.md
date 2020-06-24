@@ -1,9 +1,10 @@
 - [[Home|Home]]
 - [[Build instructions|Build]]
 - [[FAQ|FAQ]]
+- [[Methodology||Methodology]]
 - ISAs
-    - [[x86|ISAx86]]
-    - [[ARMv8 AArch64|ISAAArch64]]
+    - [[x86|ISA - x86]]
+    - [[ARMv8 AArch64|ISA - AArch64]]
 - Architectures
     - AMD
         - [[AMD Zen|Zen]]
@@ -18,8 +19,8 @@
         - [[Intel Kabylake|Skylake]]
         - [[Intel Skylake X|SkylakeSP]]
         - [[Intel Cascadelake SP/AP|CascLakeSP]]
-        - [[Intel IceLake|Ice lake]]
-        - [[Intel SunnyCove|Ice lake]]
+        - [[Intel IceLake|Ice Lake]]
+        - [[Intel SunnyCove|Ice Lake]]
     - ARM/Marvell
         - [[Marvell Thunder X2|Marvell Thunder X2]]
 
@@ -32,5 +33,5 @@
         - [[ibench|ibench]]
         - [[PMEVo|PMEvo]]
     - Database integration
-        - [[using benchmark results||benchImport]]
-        - [[using uops.info|modelImporter]]
+        - [[using benchmark results||Import benchmark outputs]]
+        - [[using uops.info|Model importer]]
