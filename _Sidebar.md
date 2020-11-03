@@ -21,8 +21,9 @@
         - [[Intel Cascadelake SP/AP|CascLakeSP]]
         - [[Intel IceLake|Ice Lake]]
         - [[Intel SunnyCove|Ice Lake]]
-    - ARM/Marvell
+    - ARM-based
         - [[Marvell Thunder X2|Marvell Thunder X2]]
+        - [[Fujitsu A64FX|Fujitsu A64FX]]
 
 - Tutorials
     - [[Starting with OSACA|TutorialStart]]
