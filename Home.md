@@ -29,7 +29,8 @@ Bibtex:
 >   year={2018},  
 >   volume={},  
 >   number={},  
->   pages={121-131},}  
+>   pages={121-131},
+>   doi={10.1109/PMBS.2018.8641578}}  
 
 Furthermore, in 2019, we added support for non-x86 microarchitectures:
 
@@ -43,4 +44,5 @@ Bibtex:
 >   year={2019},  
 >   volume={},  
 >   number={},  
->   pages={1-6},}  
+>   pages={1-6},
+>   doi={10.1109/PMBS49563.2019.00006}}
